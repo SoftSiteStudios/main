@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>SoftSite Studios — простые сайты 5 000₽</title>
+    <meta
+      name="description"
+      content="SoftSite Studio — разработка простых и стильных сайтов: портфолио, визитка, лендинг, рекламный сайт. Быстро, аккуратно, современно — фиксированная цена 5 000₽."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header>
+      <div class="container">
+        <nav class="nav" aria-label="Главное меню">
+          <a class="brand" href="#home" aria-label="На главную">
+            <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c5cff" />
+                  <stop offset="0.55" stop-color="#24f2b5" />
+                  <stop offset="1" stop-color="#ff4fd8" />
+                </linearGradient>
+                <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="2.5" result="b" />
+                  <feColorMatrix
+                    in="b"
+                    type="matrix"
+                    values="
+                    1 0 0 0 0
+                    0 1 0 0 0
+                    0 0 1 0 0
+                    0 0 0 0.9 0"
+                  />
+                  <feMerge>
+                    <feMergeNode />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <path
+                d="M14 19.5C14 14.8 17.8 11 22.5 11h19C46.2 11 50 14.8 50 19.5v5.2c0 2.3-.9 4.5-2.6 6.2l-5.1 5.1c-2.7 2.7-6.4 4.2-10.2 4.2H26c-6.6 0-12-5.4-12-12v-8.9z"
+                fill="rgba(255,255,255,0.06)"
+                stroke="rgba(255,255,255,0.14)"
+              />
+              <path
+                d="M19 21.6c0-3.1 2.5-5.6 5.6-5.6h14.8c3.1 0 5.6 2.5 5.6 5.6v1.7c0 1.5-.6 2.9-1.7 4L40.8 32c-2 2-4.8 3.2-7.7 3.2h-4.8c-5 0-9.1-4.1-9.1-9.1v-4.5z"
+                fill="url(#g)"
+                filter="url(#glow)"
+              />
+              <path
+                d="M20.5 46.2c5.2-3.7 11.1-5.6 17.8-5.6 3.3 0 6.5.4 9.7 1.3 1 .3 1.6 1.2 1.3 2.2-.3 1-1.2 1.6-2.2 1.3-2.8-.8-5.8-1.2-8.8-1.2-5.9 0-11.2 1.7-15.8 5-1 .7-2.2.5-2.8-.4-.6-1-.4-2.3.6-3z"
+                fill="rgba(255,255,255,0.7)"
+                opacity="0.85"
+              />
+            </svg>
+            <span class="brand-title">
+              <strong>SoftSite Studios</strong>
+              <span>простые сайты • быстро • аккуратно</span>
+            </span>
+          </a>
+
+          <div class="menu" role="navigation"></div>
+
+          <div class="nav-right">
+            <div class="chip" title="Живой график цен на сайты (2026)">
+              <div>
+                <small>Рынок 2026 vs SoftSite Studios</small>
+                <strong><span id="marketPrice">—</span>₽ → 5 000₽</strong>
+              </div>
+              <canvas class="spark" id="spark" width="220" height="60" aria-label="Мини-график цен"></canvas>
+            </div>
+            <a class="btn primary" href="#contacts">Заказать</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero container" aria-label="Главная">
+        <div class="hero-grid">
+          <div class="card hero-left reveal">
+            <div class="badge" aria-label="Статус">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Свободные слоты на этой неделе</span>
+            </div>
+            <h1>
+              Простой, стильный сайт
+              <span style="color: rgba(36, 242, 181, 0.95)">за 5 000₽</span>
+              — без лишней суеты
+            </h1>
+            <p class="lead">
+              <strong>SoftSite Studio</strong> делаем простые сайты: портфолио, визитки, лендинги и рекламные страницы.
+              Быстро, аккуратно, адаптивно — без лишних сложностей.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn primary" href="#cases">Посмотреть кейсы</a>
+              <a class="btn" href="#contacts">Контактные данные</a>
+            </div>
+
+            <div class="price-row">
+              <div class="price-card">
+                <div class="kpi">
+                  <small>Наша цена</small>
+                  <strong>5 000₽</strong>
+                  <div class="sub">фиксировано для “простых” сайтов</div>
+                </div>
+              </div>
+              <div class="price-card">
+                <div class="kpi">
+                  <small>Срок</small>
+                  <strong>от 1 дня</strong>
+                  <div class="sub">быстрее, если есть тексты и фото</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card hero-right reveal" aria-label="Преимущества и форматы">
+            <div class="mini">
+              <h3>Что вы получаете</h3>
+              <p>Сайт выглядит “дороже”, чем стоит: типографика, сетка, анимации, адаптивность.</p>
+              <ul>
+                <li class="pill"><span>Портфолио / визитка</span><code>1–3 блока</code></li>
+                <li class="pill"><span>Лендинг / реклама</span><code>до 6 блоков</code></li>
+                <li class="pill"><span>Сайт‑карточка</span><code>коротко & ясно</code></li>
+              </ul>
+            </div>
+            <div class="mini">
+              <h3>Встроенные “мелочи”, которые важны</h3>
+              <p>Кликабельность, мягкий скролл, микроанимация, аккуратные отступы и типографика.</p>
+            </div>
+            <div class="mini">
+              <h3>Честно про цену</h3>
+              <p>
+                В 2026 похожие сайты часто стоят дороже. Мы держим
+                <strong style="color: rgba(255, 255, 255, 0.92)">5 000₽</strong>, потому что используем быстрый, и
+                эффективный метод написания сайта который будет адаптирован под вас.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section container" aria-label="Преимущества">
+        <div class="section-head reveal">
+          <div>
+            <h2>Преимущества</h2>
+            <p>Фокус на простых сайтах: быстро запускаем и аккуратно оформляем.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M7 12.5l3 3 7-8"
+                  stroke="rgba(36,242,181,0.95)"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Быстрый запуск</h3>
+            <p>Стартуем с нуля и пишем всё под вас: адаптив, секции, кнопки — быстро и эффективно.</p>
+          </div>
+
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 12h16M12 4v16"
+                  stroke="rgba(124,92,255,0.95)"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Современный стиль</h3>
+            <p>Мягкие градиенты, стекло‑эффект, типографика и анимации — современно и чисто.</p>
+          </div>
+
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3l8 6v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V9l8-6z"
+                  stroke="rgba(255,79,216,0.9)"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Просто поддерживать</h3>
+            <p>Понятная структура. Добавим ваши ссылки, тексты и фото.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="cases" class="section container" aria-label="Кейсы">
+        <div class="section-head reveal">
+          <div>
+            <h2>Кейсы компании</h2>
+          </div>
+        </div>
+
+        <div class="cases-grid">
+          <div class="cases reveal">
+            <div style="display: flex; justify-content: space-between; gap: 14px; align-items: baseline">
+              <div>
+                <strong style="font-size: 15px">2 проекта</strong>
+                <div style="color: rgba(255, 255, 255, 0.55); margin-top: 4px; font-size: 12px">
+                  Нажмите — откроется в новой вкладке
+                </div>
+              </div>
+              <div style="font-family: var(--mono); font-size: 12px; color: rgba(255, 255, 255, 0.7)">2026</div>
+            </div>
+
+            <div class="cases-list">
+              <a class="case-link" href="https://softsitestudios.github.io/Aurora-Beauty-Studio/" target="_blank" rel="noreferrer" data-case="1">
+                <span class="left">
+                  <strong>Сайт для нашего клиента</strong>
+                  <span>Небольшой сайт для небольшой студии красоты</span>
+                </span>
+                <span class="right">
+                  Открыть
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M7 17L17 7M10 7h7v7"
+                      stroke="rgba(255,255,255,0.82)"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+
+              <a class="case-link" href="https://softsitestudios.github.io/LayoutSait/" target="_blank" rel="noreferrer" data-case="2">
+                <span class="left">
+                  <strong>Готовый макет для ознакомления:</strong>
+                  <span>Шаблон сайта, подогнаный под стиль 2026 года.</span>
+                </span>
+                <span class="right">
+                  Открыть
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M7 17L17 7M10 7h7v7"
+                      stroke="rgba(255,255,255,0.82)"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="hint">
+              Подсказка: замените ссылки `example.com` и `example.org` на ваши.
+            </div>
+          </div>
+
+          <div class="side reveal">
+            <h3>Как мы работаем</h3>
+            <p>Короткий процесс, чтобы не тратить ваше время уточняем только важные детали и приступаем к работе! .</p>
+            <div class="steps" aria-label="Этапы">
+              <div class="step">
+                <div class="n">01</div>
+                <div class="t">
+                  <strong>Собираем материалы</strong>
+                  <span>Название, контакты, 3–6 тезисов, фото/логотип (если есть).</span>
+                </div>
+              </div>
+              <div class="step">
+                <div class="n">02</div>
+                <div class="t">
+                  <strong>Делаем первый вариант</strong>
+                  <span>Структура + стиль. Вы смотрите и даёте правки.</span>
+                </div>
+              </div>
+              <div class="step">
+                <div class="n">03</div>
+                <div class="t">
+                  <strong>Доводим до “вау”</strong>
+                  <span>Полируем детали, проверяем адаптив и скорость.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="section container" aria-label="Контактные данные">
+        <div class="section-head reveal">
+          <div>
+            <h2>Контактные данные</h2>
+          </div>
+        </div>
+
+        <div class="contacts">
+          <div class="contact-card reveal">
+            <h3>Напишите нам</h3>
+            <p>Напишите тип сайта и что должно быть на странице — ответим и начнём.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span>Telegram</span>
+                <code id="tgHandle">@Manager_SoftSite_Studios</code>
+              </div>
+              <div class="contact-item">
+                <span>Email</span>
+                <code id="email">softsitestudios@gmail.com</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Быстрый запрос</h3>
+            <p>Скопируйте шаблон и отправьте в Telegram или нам на почту.</p>
+
+            <div class="cases-list" style="margin-top: 12px">
+              <button class="case-link" type="button" id="copyBrief" style="cursor: pointer; text-align: left">
+                <span class="left">
+                  <strong>Скопировать запрос</strong>
+                  <span>1 минута — и мы уже в деле!</span>
+                </span>
+                <span class="right">
+                  Скопировать
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M9 9h10v10H9V9z"
+                      stroke="rgba(255,255,255,0.82)"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"
+                      stroke="rgba(255,255,255,0.82)"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <div class="hint" id="toast" role="status" aria-live="polite" style="min-height: 20px"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="container">
+        <div style="display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap">
+          <div>© <span id="year"></span> SoftSite Studios</div>
+          <div style="font-family: var(--mono)">Профисиональные сайты • 2026</div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
